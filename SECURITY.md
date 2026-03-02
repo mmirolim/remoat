@@ -60,3 +60,7 @@ Remoat is designed to run on your local machine with no external attack surface.
 3. Don't share your bot token — if compromised, revoke it via [@BotFather](https://t.me/BotFather) and run `remoat setup` again
 4. Run `remoat doctor` periodically to verify your configuration
 5. Keep Remoat and its dependencies up to date
+
+## Security Review
+
+- Latest source review: [docs/SECURITY_ANALYSIS.md](docs/SECURITY_ANALYSIS.md)
